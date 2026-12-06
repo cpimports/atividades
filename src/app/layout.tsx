@@ -6,6 +6,7 @@ import { Toaster } from "@/components/ui/toaster";
 import AnnouncementBar from '@/components/layout/AnnouncementBar';
 import SocialProofNotification from '@/components/shared/SocialProofNotification';
 import UTMHandler from '@/components/shared/UTMHandler';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -94,6 +95,7 @@ export default function RootLayout({
         <SocialProofNotification />
         {/* Configurado para capturar e persistir UTMs e anexar nos links dos domínios de checkout */}
         <UTMHandler checkoutDomains={["pay.cakto.com.br", "loja.geniozinhoemacao.com.br"]} />
+        <SpeedInsights />
         
         {/* InitiateCheckout Event Script for UTMify - Rastreamento garantido com repasse de UTMs para checkout */}
         <Script id="initiate-checkout-tracker" strategy="afterInteractive">
