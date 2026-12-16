@@ -158,7 +158,7 @@ summary {
   display: flex;
   gap: 10px;
   width: max-content;
-  animation: mq-l 55s linear infinite;
+  animation: mq-l 68s linear infinite;
 }
 
 .track.r {
@@ -218,7 +218,7 @@ summary {
 
 .gal-item {
   flex: none;
-  width: 150px;
+  width: 210px;
   padding: 0;
   border: 0;
   background: none;
@@ -238,7 +238,7 @@ summary {
   }
 
   .gal-item {
-    width: 190px;
+    width: 260px;
   }
 }
 `;
